@@ -2799,6 +2799,27 @@ a {
   letter-spacing: 0.06em;
 }
 
+.footer__sitemap {
+  max-width: var(--container);
+  margin: 0 auto 16px;
+  padding: 8px 16px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 16px;
+  font-size: 13px;
+}
+
+.footer__sitemap a {
+  color: rgba(255, 255, 255, 0.88);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer__sitemap a:hover {
+  text-decoration: underline;
+}
+
 .footer__copy {
   max-width: var(--container);
   margin: 0 auto;
